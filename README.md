@@ -32,7 +32,7 @@ Este repositório serve como **documento complementar** ao seguinte Trabalho de 
 
 | Campo | Descrição |
 | :--- | :--- |
-| **Título** | Automação da geração de SDD e utilização em IA para TCC, integrando Ontologia e Grafos de Conhecimento |
+| **Título** | Sistematização da técnica SDD por meio da ferramenta Homogenise |
 | **Curso** | Engenharia de Software |
 | **Instituição** | Associação Propagadora Esdeva — Centro Universitário Academia (UniAcademia) |
 | **Ano** | 2026 |
@@ -108,7 +108,7 @@ O arquivo [`ontriscal_gufo_owl.owl`](./ontologia-ontriscal/ontriscal_gufo_owl.ow
 | **Fundamentação ontológica** | gUFO — *gentle Unified Foundational Ontology* (`http://purl.org/nemo/gufo#`) |
 | **Classes únicas declaradas** | 324 |
 | **Relações de subclasse (`SubClassOf`)** | 326 |
-| **Propriedades de objeto (`ObjectProperty`)** | 112 |
+| **Propriedades de objeto (`ObjectProperty`)** | 36 |
 | **Editor utilizado** | Protégé[^1] |
 
 ### Prefixos declarados
