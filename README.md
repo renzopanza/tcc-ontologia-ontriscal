@@ -10,7 +10,7 @@
 
 ---
 
-## 📑 Sumário
+## Sumário
 
 - [Sobre o projeto](#sobre-o-projeto)
 - [Repositório relacionado](#repositório-relacionado)
@@ -26,7 +26,7 @@
 
 ---
 
-## 📖 Sobre o projeto
+## Sobre o projeto
 
 Este repositório serve como **documento complementar** ao seguinte Trabalho de Conclusão de Curso:
 
@@ -41,13 +41,13 @@ Este repositório serve como **documento complementar** ao seguinte Trabalho de 
 
 ---
 
-## 🔗 Repositório relacionado
+## Repositório relacionado
 
 - **Implementação (HOMOGENISE):** <https://github.com/evaldo/homogenise>
 
 ---
 
-## 🧠 A ontologia ONTRISCAL
+## A ontologia ONTRISCAL
 
 A **Ontologia da Estratificação de Riscos em Saúde Mental (ONTRISCAL)** foi desenvolvida por **Silva (2023)** para utilização na aplicação **HOMOGENISE**, tendo como fundamentação a ontologia de alto nível **Unified Foundational Ontology (UFO)**.
 
@@ -68,7 +68,7 @@ A ONTRISCAL foi construída em colaboração com **especialistas em psicologia c
 
 ---
 
-## 🔬 Relação com o TCC
+## Relação com o TCC
 
 Durante o desenvolvimento do presente trabalho, a ontologia ONTRISCAL foi adotada como **domínio base** em três frentes:
 
@@ -78,7 +78,7 @@ Durante o desenvolvimento do presente trabalho, a ontologia ONTRISCAL foi adotad
 
 ---
 
-## 📂 Estrutura do repositório
+## Estrutura do repositório
 
 ```text
 tcc-ontologia-ontriscal/
@@ -95,7 +95,7 @@ tcc-ontologia-ontriscal/
 
 ---
 
-## 📦 Arquivo `.owl`
+## Arquivo `.owl`
 
 O arquivo [`ontriscal_gufo_owl.owl`](./ontologia-ontriscal/ontriscal_gufo_owl.owl) é a **serialização formal** da ONTRISCAL, contendo a totalidade das classes, hierarquias e propriedades de objeto que materializam o domínio modelado.
 
@@ -129,11 +129,11 @@ gufo       = "http://purl.org/nemo/gufo#"
 3. A hierarquia de classes pode ser navegada pela aba **Classes** (ou **Entities → Class hierarchy**);
 4. As propriedades de objeto que relacionam as classes ficam disponíveis na aba **Object Properties**.
 
-> 💡 As classes da ONTRISCAL são organizadas como subclasses dos conceitos fundacionais do gUFO — em especial, `gufo:FunctionalComplex` (para entidades concretas do domínio clínico) e `gufo:Category` (para tipos abstratos).
+> As classes da ONTRISCAL são organizadas como subclasses dos conceitos fundacionais do gUFO — em especial, `gufo:FunctionalComplex` (para entidades concretas do domínio clínico) e `gufo:Category` (para tipos abstratos).
 
 ---
 
-## 🗂️ Classes da ONTRISCAL
+## Classes da ONTRISCAL
 
 A ONTRISCAL possui classes criadas para representar **conceitos e propriedades** relevantes ao seu domínio, utilizadas para a anotação de **dados clínicos, sociodemográficos e níveis de cuidado** *(Silva, 2023)*.
 
@@ -169,11 +169,11 @@ A hierarquia completa é apresentada nas figuras a seguir, exportadas diretament
 
 ---
 
-> 💡 Todas as imagens são de **autoria própria** e foram produzidas utilizando o **Protégé**[^1].
+> Todas as imagens são de **autoria própria** e foram produzidas utilizando o **Protégé**[^1].
 
 ---
 
-## 📚 Referências
+## Referências
 
 - DA SILVA, Evaldo de Oliveira. **Homogenise: método para modelagem ontológica do conhecimento em pesquisas quali-quanti**. 2023.
 - GUIZZARDI, Giancarlo et al. **gUFO: A Lightweight Implementation of the Unified Foundational Ontology (UFO)**. NEMO — Núcleo de Estudos em Modelagem Conceitual e Ontologias / UFES. Disponível em: <https://nemo-ufes.github.io/gufo/>.
@@ -182,7 +182,7 @@ A hierarquia completa é apresentada nas figuras a seguir, exportadas diretament
 
 ---
 
-## ✍️ Autoria
+## Autoria
 
 **Renzo Faedda Panza**
 Graduando em Engenharia de Software — UniAcademia
